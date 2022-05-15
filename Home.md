@@ -1,0 +1,3 @@
+|Sl.No.|Project Name|Electrical Components|Mechanical Components|Mechanism or working Principle Identified|Links|
+|---|---|---|---|---|---|
+|1|Autonumous Step Climbing bot|5V usb, lithium battery, resistor|DC motor, Stepper motor|Here we entering laptop key as to robot autonomously. If we press 1 in the keyboard the robot will move in the FORWARD direction. When key 2pressed the robot will move in the REVERSE direction. When key 3 pressed the robot will move in the RIGHT direction, When key 4 pressed the robot will move in the LEFT direction, When key 5 pressed the robot will move in the STOP direction|http://www.iraj.in/journal/journal_file/journal_pdf/3-263-146986253898-103.pdf|
